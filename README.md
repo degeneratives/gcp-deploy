@@ -31,5 +31,3 @@ jobs:
 
 Apps in the shared project sit behind Google sign-in (Identity-Aware Proxy); the organization forbids public Cloud Run services.
 
-This repository is private, so its Actions access setting must allow other repositories in the organization to use
-its workflows (Settings, Actions, General, Access: "Accessible from repositories in the 'degeneratives' organization").
